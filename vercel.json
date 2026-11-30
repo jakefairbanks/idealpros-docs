@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/production",
+      "destination": "https://idealpros-production-docs-jake-2947s-projects.vercel.app/"
+    },
+    {
+      "source": "/production/",
+      "destination": "https://idealpros-production-docs-jake-2947s-projects.vercel.app/"
+    },
+    {
+      "source": "/production/:path*",
+      "destination": "https://idealpros-production-docs-jake-2947s-projects.vercel.app/:path*"
+    }
+  ]
+}
